@@ -26,8 +26,8 @@
     }
   },
   "last_comms_sha": "cd6b5570c42248f5f664d7a8bee6b9576bce5c91",
-  "last_run": "2026-11-27T18:56:39Z",
-  "last_sha": "b251a3d4a6f1912e13412750df1ef23c477ab25e",
+  "last_run": "2026-12-09T09:37:03Z",
+  "last_sha": "78f42658db185f9711cd39d8e7ff9f6d159e7e30",
   "prs": {
     "1": {
       "head": "c1-contrast",
@@ -431,8 +431,8 @@
     },
     "171": {
       "head": "readme-en",
-      "merged_at": null,
-      "state": "OPEN"
+      "merged_at": "2026-12-09T09:36:52Z",
+      "state": "MERGED"
     },
     "18": {
       "head": "d-pivot-extensie",
